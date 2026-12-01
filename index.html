@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ارزون هوش | چت با عکس و فایل</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="header">
+<div class="logo">ارزون هوش</div>
+<div class="subtitle">دو کلید هم‌زمان + ارسال عکس و فایل</div>
+</header>
+<main class="container">
+<aside class="panel">
+<h3>تنظیمات</h3>
+<label>درگاه</label>
+<select id="gateway">
+<option value="metis">متیس (tpsg-...) - بدون فیلتر</option>
+<option value="general">درگاه دوم (sk-...)</option>
+</select>
+<label>مدل</label>
+<select id="model"></select>
+<label>حالت اتصال</label>
+<select id="mode">
+<option value="server">از طریق سرور داخلی (امن)</option>
+<option value="direct">مستقیم از مرورگر (فقط تست)</option>
+</select>
+<div id="directKeys">
+<input type="password" id="directKey" placeholder="کلید همین درگاه برای تست مستقیم" />
+</div>
+<label>خلاقیت: <span id="tempVal">0.7</span></label>
+<input type="range" id="temp" min="0" max="1.5" step="0.1" value="0.7" />
+<button id="clear" class="ghost">پاک کردن چت</button>
+<p id="status" class="status">آماده است</p>
+<p class="hint">کلید اصلی فقط در فایل .env روی سرور می‌ماند. عکس تا ۴ مگ و فایل متنی تا ۵۰ هزار کاراکتر پشتیبانی می‌شود.</p>
+</aside>
+<section class="chat-wrap">
+<div id="messages" class="messages"></div>
+<div id="preview" class="preview"></div>
+<div class="input-row">
+<button id="imgBtn" class="icon-btn" title="ارسال عکس">عکس</button>
+<button id="fileBtn" class="icon-btn" title="ارسال فایل">فایل</button>
+<input type="file" id="imgInput" accept="image/*" hidden />
+<input type="file" id="fileInput" accept=".txt,.md,.csv,.json,.js,.py,.html,.css" hidden />
+<input type="text" id="input" placeholder="پیامت را بنویس..." />
+<button id="send">ارسال</button>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

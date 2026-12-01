@@ -1,0 +1,29 @@
+*{box-sizing:border-box;font-family:Tahoma,Vazirmatn,sans-serif}
+body{margin:0;background:#0f1419;color:#fff}
+.header{text-align:center;padding:24px;background:linear-gradient(135deg,#6d28d9,#2563eb)}
+.logo{font-size:32px;font-weight:800}
+.subtitle{opacity:.9;margin-top:6px;font-size:14px}
+.container{display:flex;gap:16px;padding:16px;max-width:1100px;margin:auto;min-height:80vh}
+.panel{width:300px;background:#1a2230;padding:16px;border-radius:12px;flex-shrink:0;height:fit-content}
+.panel label{display:block;margin:12px 0 4px;font-size:13px;opacity:.9}
+.panel select,.panel input{width:100%;padding:10px;border-radius:8px;border:1px solid #333;background:#0f1419;color:#fff}
+.panel button{width:100%;margin-top:10px;padding:10px;border:0;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+.panel button.ghost{background:#333}
+.status{font-size:12px;background:#0f1419;border:1px solid #333;border-radius:8px;padding:8px;margin-top:12px;line-height:1.8}
+.hint{font-size:12px;opacity:.65;line-height:1.9}
+.chat-wrap{flex:1;background:#1a2230;border-radius:12px;display:flex;flex-direction:column;overflow:hidden}
+.messages{flex:1;padding:16px;overflow-y:auto;display:flex;flex-direction:column;gap:10px;min-height:400px;max-height:62vh}
+.msg{padding:12px;border-radius:10px;max-width:86%;white-space:pre-wrap;line-height:1.9;font-size:14px}
+.msg.user{background:#2563eb;align-self:flex-start}
+.msg.bot{background:#0f1419;border:1px solid #333;align-self:flex-end}
+.msg img{max-width:220px;border-radius:8px;display:block;margin-top:8px}
+.preview{display:flex;gap:8px;padding:8px 12px;flex-wrap:wrap}
+.preview-item{background:#0f1419;border:1px solid #444;border-radius:8px;padding:6px 8px;font-size:12px;display:flex;gap:6px;align-items:center}
+.preview-item img{width:44px;height:44px;object-fit:cover;border-radius:6px}
+.preview-item button{background:#ef4444;border:0;color:#fff;border-radius:6px;cursor:pointer}
+.input-row{display:flex;gap:8px;padding:12px;border-top:1px solid #333}
+.input-row input[type=text]{flex:1;padding:12px;border-radius:8px;border:1px solid #333;background:#0f1419;color:#fff}
+.input-row button{padding:12px 18px;border:0;border-radius:8px;cursor:pointer;color:#fff}
+#send{background:#16a34a}
+.icon-btn{background:#374151}
+@media(max-width:820px){.container{flex-direction:column}.panel{width:100%}}
